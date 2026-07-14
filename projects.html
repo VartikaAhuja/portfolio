@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="clinical">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Vartika Ahuja</title>
+<meta name="description" content="Case studies in microbiome genomics, AMR detection, soil metagenomics, toxicity prediction, and alternative splicing analysis by Vartika Ahuja.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--
+  NOTE TO VARTIKA: outcomes marked [add finding] are placeholders drafted
+  from your project descriptions. Swap in your actual results — which
+  taxa/pathways separated groups, which AMR gene classes were most
+  prevalent, diversity findings, etc. — whenever you're ready to share
+  them publicly (e.g. once the related manuscripts are further along).
+-->
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="logo-mark">Vartika Ahuja</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="https://github.com/VartikaAhuja" target="_blank" rel="noopener" class="nav-github">GitHub</a>
+      <div class="theme-switch">
+        <button data-theme="clinical" class="active">Clinical</button>
+        <button data-theme="dark-sci">Scientific</button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">MENU</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page-intro wrap reveal">
+    <p class="eyebrow">Selected Work</p>
+    <h1 style="font-size:clamp(2rem,4vw,2.6rem);">Case studies</h1>
+    <p style="margin-top:18px;">Seven projects spanning human, environmental, and computational biology — each run end to end, from raw data to a validated finding.</p>
+  </div>
+
+  <section class="tight">
+    <div class="wrap-wide">
+
+      <p class="project-group-label reveal">TCS Research — Life Sciences R&amp;D</p>
+
+      <!-- PROJECT 1 -->
+      <div class="project-card reveal">
+        <div class="project-head">
+          <div>
+            <p class="eyebrow">Microbiome Genomics · Human Cohort</p>
+            <h3>Vaginal Microbiome Profiling in Preterm vs. Term Pregnancies</h3>
+          </div>
+          <svg class="project-diagram" width="140" height="60" viewBox="0 0 140 60" aria-hidden="true">
+            <g stroke="var(--border-strong)" stroke-width="1" fill="none">
+              <line x1="20" y1="30" x2="60" y2="15"/>
+              <line x1="20" y1="30" x2="60" y2="45"/>
+              <line x1="60" y1="15" x2="110" y2="30"/>
+              <line x1="60" y1="45" x2="110" y2="30"/>
+              <line x1="60" y1="15" x2="60" y2="45"/>
+            </g>
+            <circle cx="20" cy="30" r="5" style="fill:var(--accent)"/>
+            <circle cx="60" cy="15" r="5" style="fill:var(--accent-2)"/>
+            <circle cx="60" cy="45" r="5" style="fill:var(--accent-2)"/>
+            <circle cx="110" cy="30" r="5" style="fill:var(--accent)"/>
+          </svg>
+        </div>
+
+        <div class="project-body-grid">
+          <div>
+            <h4>Objective</h4>
+            <p>Determine whether vaginal microbiome composition distinguishes preterm from term delivery across 425 pregnant Indian women, and surface taxa or functional signatures linked to preterm risk.</p>
+          </div>
+          <div>
+            <h4>Approach</h4>
+            <p>Led the full pipeline — metadata and data cleaning, abundance table generation, then differential abundance testing, taxa co-occurrence network analysis, functional profiling, unsupervised sample clustering, and metadata-taxa correlation analysis.</p>
+          </div>
+          <div>
+            <h4>Outcome</h4>
+            <p>[add finding — e.g. which taxa or functional pathways separated preterm from term samples]</p>
+          </div>
+        </div>
+
+        <div class="project-tags tag-row">
+          <span class="tag">DADA2</span>
+          <span class="tag">ANCOM-BC</span>
+          <span class="tag">SparCC</span>
+          <span class="tag">PICRUSt2</span>
+          <span class="tag">Mann-Whitney U</span>
+          <span class="tag">R</span>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card reveal">
+        <div class="project-head">
+          <div>
+            <p class="eyebrow">Environmental Metagenomics · WGS</p>
+            <h3>Antimicrobial Resistance Genes in Indian Landfill Metagenomes</h3>
+          </div>
+          <svg class="project-diagram" width="140" height="60" viewBox="0 0 140 60" aria-hidden="true">
+            <g stroke="var(--border-strong)" stroke-width="1" fill="none">
+              <line x1="20" y1="30" x2="70" y2="30"/>
+              <line x1="70" y1="30" x2="120" y2="30"/>
+            </g>
+            <circle cx="20" cy="30" r="5" style="fill:var(--accent)"/>
+            <circle cx="70" cy="30" r="6" style="fill:var(--accent-2)"/>
+            <circle cx="120" cy="30" r="5" style="fill:var(--accent)"/>
+          </svg>
+        </div>
+
+        <div class="project-body-grid">
+          <div>
+            <h4>Objective</h4>
+            <p>Identify which antimicrobial resistance (AMR) genes and taxa are present in environmental landfill samples across India — an environmental reservoir with direct public-health relevance.</p>
+          </div>
+          <div>
+            <h4>Approach</h4>
+            <p>Performed whole-genome shotgun sequencing (WGS) analysis of landfill metagenomes, screening for resistance genes and their taxonomic origin.</p>
+          </div>
+          <div>
+            <h4>Outcome</h4>
+            <p>[add finding — e.g. most prevalent resistance gene classes or source taxa]</p>
+          </div>
+        </div>
+
+        <div class="project-tags tag-row">
+          <span class="tag">WGS</span>
+          <span class="tag">MEGARes</span>
+          <span class="tag">AMRFinder</span>
+          <span class="tag">Metagenomics</span>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card reveal">
+        <div class="project-head">
+          <div>
+            <p class="eyebrow">Soil Metagenomics · Multi-Domain</p>
+            <h3>Bacterial, Archaeal &amp; Fungal Diversity in Indian Soil</h3>
+          </div>
+          <svg class="project-diagram" width="140" height="60" viewBox="0 0 140 60" aria-hidden="true">
+            <g stroke="var(--border-strong)" stroke-width="1" fill="none">
+              <line x1="25" y1="14" x2="70" y2="46"/>
+              <line x1="70" y1="14" x2="70" y2="46"/>
+              <line x1="115" y1="14" x2="70" y2="46"/>
+            </g>
+            <circle cx="25" cy="14" r="4" style="fill:var(--accent)"/>
+            <circle cx="70" cy="14" r="4" style="fill:var(--accent)"/>
+            <circle cx="115" cy="14" r="4" style="fill:var(--accent)"/>
+            <circle cx="70" cy="46" r="6" style="fill:var(--accent-2)"/>
+          </svg>
+        </div>
+
+        <div class="project-body-grid">
+          <div>
+            <h4>Objective</h4>
+            <p>Characterize the microbial diversity of Indian soil samples across all three relevant domains — bacteria, archaea, and fungi.</p>
+          </div>
+          <div>
+            <h4>Approach</h4>
+            <p>Combined 16S rRNA sequencing for bacteria and archaea with ITS sequencing for fungi, performing in silico taxonomic analysis across both marker types.</p>
+          </div>
+          <div>
+            <h4>Outcome</h4>
+            <p>[add finding — e.g. dominant taxa or diversity pattern across sites]</p>
+          </div>
+        </div>
+
+        <div class="project-tags tag-row">
+          <span class="tag">16S rRNA</span>
+          <span class="tag">ITS</span>
+          <span class="tag">Metagenomics</span>
+          <span class="tag">Taxonomic Profiling</span>
+        </div>
+      </div>
+
+      <!-- PROJECT 4 -->
+      <div class="project-card reveal">
+        <div class="project-head">
+          <div>
+            <p class="eyebrow">Machine Learning · Cheminformatics</p>
+            <h3>Toxicity Prediction from Molecular Structure</h3>
+          </div>
+          <svg class="project-diagram" width="140" height="60" viewBox="0 0 140 60" aria-hidden="true">
+            <g stroke="var(--border-strong)" stroke-width="1.2" fill="none">
+              <polygon points="30,15 45,22 45,38 30,45 15,38 15,22"/>
+              <line x1="45" y1="30" x2="105" y2="30"/>
+            </g>
+            <circle cx="105" cy="30" r="7" style="fill:var(--accent-2)"/>
+          </svg>
+        </div>
+
+        <div class="project-body-grid">
+          <div>
+            <h4>Objective</h4>
+            <p>Predict the toxicity of chemical compounds directly from molecular structure — a problem increasingly suited to architectures built for sequence and language, not just tabular features.</p>
+          </div>
+          <div>
+            <h4>Approach</h4>
+            <p>Started with classical machine learning baselines, moved to basic deep learning architectures, and is now extending the work to chemical language models (CLMs) trained on molecular representations.</p>
+          </div>
+          <div>
+            <h4>Outcome</h4>
+            <p>An evolving benchmark comparing ML, DL, and CLM approaches for structure-based toxicity prediction.</p>
+          </div>
+        </div>
+
+        <div class="project-tags tag-row">
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Deep Learning</span>
+          <span class="tag">Chemical Language Models</span>
+        </div>
+      </div>
+
+      <p class="project-group-label reveal">Independent Research</p>
+
+      <!-- PROJECT 5 -->
+      <div class="project-card reveal">
+        <div class="project-head">
+          <div>
+            <p class="eyebrow">Cancer Genomics · M.Sc. Thesis</p>
+            <h3>Alternative Splicing Analysis of an Indian Pan-Cancer Cohort</h3>
+          </div>
+          <svg class="project-diagram" width="140" height="60" viewBox="0 0 140 60" aria-hidden="true">
+            <g stroke="var(--border-strong)" stroke-width="1" fill="none">
+              <path d="M 30 40 Q 70 12 110 40"/>
+            </g>
+            <rect x="15" y="35" width="24" height="12" rx="2" style="fill:var(--accent)"/>
+            <rect x="58" y="35" width="24" height="12" rx="2" style="fill:none; stroke:var(--border-strong); stroke-dasharray:3,2;"/>
+            <rect x="101" y="35" width="24" height="12" rx="2" style="fill:var(--accent)"/>
+          </svg>
+        </div>
+
+        <div class="solo-badge">Independent — in silico + experimental</div>
+
+        <div class="project-body-grid">
+          <div>
+            <h4>Objective</h4>
+            <p>Identify alternative splicing events and splice-factor mutations with prognostic potential in an Indian pan-cancer cohort, including breast cancer (BRCA).</p>
+          </div>
+          <div>
+            <h4>Approach</h4>
+            <p>Used genomic data to find splice-factor mutations disrupting splicing or causing loss of function; used transcriptomic data to characterize overexpressed cancer-specific transcripts; evaluated diagnostic and prognostic potential via Kaplan-Meier and ROC analysis against TCGA survival data; analyzed structural and domain differences in cancer-specific isoforms; validated key findings with transcript-specific primers, RNA isolation, and RT-PCR.</p>
+          </div>
+          <div>
+            <h4>Outcome</h4>
+            <p>A validated set of candidate prognostic splice isoforms. Manuscript currently in preparation.</p>
+          </div>
+        </div>
+
+        <div class="project-tags tag-row">
+          <span class="tag">SpliceSeq</span>
+          <span class="tag">GATK</span>
+          <span class="tag">DESeq2</span>
+          <span class="tag">Lasso Regression</span>
+          <span class="tag">Kaplan-Meier / ROC</span>
+          <span class="tag">RT-PCR</span>
+        </div>
+        <p class="pub-status" style="margin-top:16px;">Guide: Prof. Bibha Choudhary, IBAB Bangalore</p>
+      </div>
+
+      <!-- PROJECT 6 -->
+      <div class="project-card reveal">
+        <div class="project-head">
+          <div>
+            <p class="eyebrow">Cancer Biology · Transcriptomics</p>
+            <h3>Phytochemicals as Cancer Therapeutics: Transcriptome Analysis</h3>
+          </div>
+        </div>
+
+        <div class="project-body-grid">
+          <div>
+            <h4>Objective</h4>
+            <p>Understand how phytochemical treatment shifts gene expression and pathway activity in cancer cell lines.</p>
+          </div>
+          <div>
+            <h4>Approach</h4>
+            <p>Analyzed RNA-seq data from phytochemical-treated cancer cell lines and performed preliminary pathway analysis.</p>
+          </div>
+          <div>
+            <h4>Outcome</h4>
+            <p>Preliminary pathway-level evidence for phytochemical mechanism of action in the tested cell lines.</p>
+          </div>
+        </div>
+
+        <div class="project-tags tag-row">
+          <span class="tag">RNA-seq</span>
+          <span class="tag">Pathway Analysis</span>
+        </div>
+        <p class="pub-status" style="margin-top:16px;">Guide: Prof. Bibha Choudhary, IBAB Bangalore</p>
+      </div>
+
+      <!-- PROJECT 7 -->
+      <div class="project-card reveal">
+        <div class="project-head">
+          <div>
+            <p class="eyebrow">Cheminformatics · Undergraduate Thesis</p>
+            <h3>In Silico Anticancer Peptide Prediction from Aloe barbadensis</h3>
+          </div>
+        </div>
+
+        <div class="project-body-grid">
+          <div>
+            <h4>Objective</h4>
+            <p>Identify peptides from the Aloe barbadensis proteome with anticancer potential, evaluating their fit for targeted drug delivery.</p>
+          </div>
+          <div>
+            <h4>Approach</h4>
+            <p>Performed in silico digestion of the proteome and predicted peptide activity using established bioinformatics tools; docked shortlisted candidates against cancer-overexpressed receptors.</p>
+          </div>
+          <div>
+            <h4>Outcome</h4>
+            <p>A shortlist of candidate anticancer peptides validated computationally through docking.</p>
+          </div>
+        </div>
+
+        <div class="project-tags tag-row">
+          <span class="tag">In Silico Digestion</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Molecular Docking</span>
+        </div>
+        <p class="pub-status" style="margin-top:16px;">Guide: Prof. Sandeep Saini, GGDSD College, Chandigarh</p>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© <span id="year"></span> Vartika Ahuja</span>
+    <span>
+      <a href="mailto:ahujavartika2000@gmail.com">ahujavartika2000@gmail.com</a> ·
+      <a href="https://www.linkedin.com/in/vartikaahuja" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://github.com/VartikaAhuja" target="_blank" rel="noopener">GitHub</a>
+    </span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
